@@ -5,7 +5,7 @@ I like turning messy data into more valuable insights.
 
 ## What I've done
 
-- **Data Analyst Intern, PT Megatama Inti Solusi** (Jun–Sep 2026): [one concrete thing you analysed + what changed because of it, with a number if you can]. Also wrote ERP extensions in AL (VS Code).
+- **Data Analyst Intern, PT Megatama Inti Solusi** (Jun–Sep 2026): Cleaned and validated records, then analyzed business performance. Also developed ERP extensions in AL (VS Code).
 - **Google Data Analytics Professional Certificate**
 - **IBM Business Analyst Professional Certificate**
 - Languages: English (Fluent), Chinese (around HSK 4), Indonesian (Native)
