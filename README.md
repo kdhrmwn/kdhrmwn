@@ -15,11 +15,11 @@ I like turning messy data into more valuable insights.
 | Project | What it answers | Stack |
 |---|---|---|
 | [olist-ecommerce-analysis](https://github.com/kdhrmwn/olist-ecommerce-analysis) | How much does late delivery hurt customer satisfaction, and where is it worst? Late orders average 2.57 stars vs 4.29 for on-time orders. | SQL, DuckDB, dbt, Python, Tableau Public |
-| [demand-forecasting](#) *(in progress)* | [Forecast of sales, so stock and staffing can be planned.] | Python, SQL, [statsmodels / LightGBM] |
+| [demand-forecasting](https://github.com/kdhrmwn/demand-forecasting) | Forecasts 13 weeks of daily sales for 500 store-items, so stock and staffing can be planned. Cuts error by 28–29% vs the best baseline in every quarter. | Python, pandas, scikit-learn |
 
 ## Tools
 
-`SQL` `Python (pandas, matplotlib)` `DuckDB` `Tableau` `Git` 
+`SQL` `Python (pandas, matplotlib, scikit-learn)` `DuckDB` `dbt` `Tableau` `Jupyter` `Git` 
 
 ## Contact
 
